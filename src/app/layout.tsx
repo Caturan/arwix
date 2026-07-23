@@ -20,6 +20,16 @@ export const metadata: Metadata = {
     shortcut: '/logo.png',
     apple: '/logo.png',
   },
+  // Emits <link rel="alternate" type="application/rss+xml" href="/feed.xml">.
+  // This is how feed readers — and anything else consuming the site — discover
+  // the feed without being told its address.
+  alternates: {
+    types: {
+      'application/rss+xml': [
+        { url: '/feed.xml', title: 'AI Pulse - Trending AI News & Research' },
+      ],
+    },
+  },
 };
 
 export default function RootLayout({
